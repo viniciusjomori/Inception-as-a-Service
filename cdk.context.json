@@ -1,0 +1,57 @@
+{
+  "vpc-provider:account=396608786543:filter.isDefault=true:region=us-east-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-0e35c091d0220e0c1",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "396608786543",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-09be621a875a5aba1",
+            "cidr": "172.31.80.0/20",
+            "availabilityZone": "us-east-1a",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          },
+          {
+            "subnetId": "subnet-04fdad0376ba92c10",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "us-east-1b",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          },
+          {
+            "subnetId": "subnet-03d8dd8e24793243e",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "us-east-1c",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          },
+          {
+            "subnetId": "subnet-00b17b552d76aa96d",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "us-east-1d",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          },
+          {
+            "subnetId": "subnet-058b27661a984c464",
+            "cidr": "172.31.48.0/20",
+            "availabilityZone": "us-east-1e",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          },
+          {
+            "subnetId": "subnet-0c5a6679bb9d286a1",
+            "cidr": "172.31.64.0/20",
+            "availabilityZone": "us-east-1f",
+            "routeTableId": "rtb-0ecd464e1988eea79"
+          }
+        ]
+      }
+    ]
+  },
+  "hosted-zone:account=396608786543:domainName=viniciusjomori.com.br:region=us-east-1": {
+    "Id": "/hostedzone/Z04025763G1LRMADUA5HB",
+    "Name": "viniciusjomori.com.br."
+  },
+  "ami:account=396608786543:filters.architecture.0=arm64:filters.image-type.0=machine:filters.name.0=ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-arm64-server-*:filters.state.0=available:filters.virtualization-type.0=hvm:owners.0=099720109477:region=us-east-1": "ami-03dc355fadfbaaf26"
+}
